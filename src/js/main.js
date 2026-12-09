@@ -51,10 +51,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const step1Val = validateItemDetails(itemData);
       const step2Val = validateCoverageParams(itemData);
 
-      if (!step1Val.isValid || !step2Val.isValid) {
-        alert("Please ensure all fields are filled out correctly.");
-        return;
-      }
+      // if (!step1Val.isValid || !step2Val.isValid) {
+      //   alert("Please ensure all fields are filled out correctly.");
+      //   return;
+      // }
 
       renderLoading(quoteResultContainer, "Connecting to Gemini AI for risk evaluation...");
 
